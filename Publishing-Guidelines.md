@@ -27,6 +27,21 @@ To use an image in the content of a post text, simply use the following syntax:
 
 `![image alt text](/uploads/logo/logo_large.png)`
 
+## Uploading
+
+To upload, you need to create a new branch with a name that is relevant to what you are trying to achieve, make sure the files you are trying to upload respect the publishing guidelines, then drag & drop them in the `/static/uploads/[path/to/the/right/folder]`. 
+
+Here are the 2 steps it take in video.
+
+Moving the files in the right folder (look at the folder name):
+
+![First Step, move files to the right folder](https://github.com/frenchtechviet/FTV-Website/raw/master/.github_content/uploading-tutorial-copy-to-folder.gif)
+
+Then commit the files in your branch:
+![First Step, move files to the right folder](https://github.com/frenchtechviet/FTV-Website/raw/master/.github_content/committing_files.gif)
+
+Then make a merge request so we can review and merge the changes.
+
 # Publishing Tools
 
 ## Shortcodes
