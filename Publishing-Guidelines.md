@@ -9,7 +9,7 @@
     2. If you upload them for a post, it's better to upload them in a folder that's specific to your post, such as `/static/uploads/posts/2020-09-this-post-name`
     3. *Size limits*
         1. As much as possible (99% of the cases), limit yourself to an ~850x600 image, unless it impacts the display quality in a significant manner
-        2. As much as possible, try to limit images to a size of 100KB each, to respect others bandwidth and display experience, unless it impacts the display quality in a significant manner
+        2. As much as possible, try to limit images to a size of 100KB each, to respect others bandwidth and display experience, unless it impacts the display quality in a significant manner. A good way to optimize your images is an image batch optimizer app such as [ImageOptim](https://imageoptim.com/mac) - for mac.
 
 # Images
 
