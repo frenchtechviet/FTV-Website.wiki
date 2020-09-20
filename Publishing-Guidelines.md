@@ -4,6 +4,23 @@
 2. The format for the file name should contain the year and month in the following format: `YYYY-MM-the-news-title-here`, so that:
   1. All files are properly organized by according posting year / month pair
   2. The publishing month is displayed in the URL to make it easy to spot the relevancy of the article
+3. If you upload images, you can upload them in the `/static/uploads/` folder, if you upload them for a post, it's better to upload them in a folder that's specific to your post, such as `/static/uploads/posts/2020-09-this-post-name`
+
+# Images
+
+## For the website template
+
+Upload images to the `/static/uploads` folder and use them using the structure `<image src="/uploads/path/to/your/image.png"/>`.
+
+## For a post
+
+if you upload images for a post, upload them in a folder under `/static/uploads` that's specific to your post, such as `/static/uploads/posts/2020-09-this-post-name`
+
+Then refer to them as `/static/uploads/posts/2020-09-this-post-name`
+
+To use an image in the content of a post text, simply use the following syntax:
+
+`![image alt text](/uploads/logo/logo_large.png)`
 
 # Publishing Tools
 
