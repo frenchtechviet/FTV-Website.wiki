@@ -2,9 +2,14 @@
 
 1. The file name should match the content and ideally be SEO-friendly so others can find it easily
 2. The format for the file name should contain the year and month in the following format: `YYYY-MM-the-news-title-here`, so that:
-  1. All files are properly organized by according posting year / month pair
-  2. The publishing month is displayed in the URL to make it easy to spot the relevancy of the article
-3. If you upload images, you can upload them in the `/static/uploads/` folder, if you upload them for a post, it's better to upload them in a folder that's specific to your post, such as `/static/uploads/posts/2020-09-this-post-name`
+    1. All files are properly organized by according posting year / month pair
+    2. The publishing month is displayed in the URL to make it easy to spot the relevancy of the article
+3. If you upload images there are a few things to pay attention to
+    1. You can upload them in the `/static/uploads/` folder
+    2. If you upload them for a post, it's better to upload them in a folder that's specific to your post, such as `/static/uploads/posts/2020-09-this-post-name`
+    3. *Size limits*
+        1. As much as possible (99% of the cases), limit yourself to an ~850x600 image, unless it impacts the display quality in a significant manner
+        2. As much as possible, try to limit images to a size of 100KB each, to respect others bandwidth and display experience, unless it impacts the display quality in a significant manner
 
 # Images
 
