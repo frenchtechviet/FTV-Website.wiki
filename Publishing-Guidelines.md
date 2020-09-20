@@ -9,6 +9,8 @@
 
 ## Shortcodes
 
+### Buttons
+
 If you want to add a button to the content, you can. There is a shortcode that was added to that effect. You can use it by typing the following in the markdown content:
 
 `{{< button link="https://google.com" text="Download the kit">}}`
